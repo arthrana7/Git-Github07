@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            height: 100px;
+            width: 100px;
+            background-color: aqua;
+            color: red;
+            border: 2px solid black;
+        }
+    </style>
+    
+</head>
+<body>
+    <div>hello</div>
+    <button id="btn1">lagao naaaaaa</button>
+    <button id="btn2">hatado maja nhi aaya</button>
+
+    <script>
+        let div = document.querySelector("div")
+        let btn1 = document.getElementById("btn1")
+        let btn2 = document.getElementById("btn2")
+        function adding(){
+            div.classList.add("box")
+        }
+
+        function removing(){
+            div.classList.remove("box")
+        }
+
+        btn1.addEventListener("click",adding)
+        btn2.addEventListener("click",removing)
+    </script>
+</body>
+</html>

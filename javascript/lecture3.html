@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            height: 100px;
+            width: 100px;
+            background-color: aqua;
+            color: red;
+            border: 2px solid black;
+        }
+        .boxx{
+            height: 200px;
+            width: 200px;
+            background-color: aquamarine;
+            color: yellow;
+            border: 2px solid black;
+        }
+    </style>
+</head>
+<body>
+    <div >hello kk</div>
+    <p>Lorem ipsum dolorsit, amet consectetur</p>
+          <button>okkk</button>
+          <button id="weeeeee">add styles</button>
+          <button id="wohooo">remove styles</button>
+    <script>
+        let box = document.querySelector("div")
+        let para = document.querySelector("p")
+
+        box.classList.add("boxx")
+        para.classList.add("box")
+
+        console.log(box)
+        console.log(para)
+
+        let btn = document.querySelector("button")
+        function consoling(){
+            console.log("chal nikal")
+        }
+        btn.addEventListener("click",consoling)
+
+        let okk = document.getElementById("button")
+        function addstyle(){
+            div.classList.add(box)
+        }
+        btn.addEventListener("click",consoling)
+
+        let kk = document.getElementById("button")
+        function consoling(){
+            div.classList.remove(box)
+        }
+        btn.addEventListener("click",consoling)
+        
+
+    </script>
+
+    
+</body>
+</html>

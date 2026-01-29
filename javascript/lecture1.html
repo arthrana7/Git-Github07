@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <h1 id="heading" class="head">hello</h1>
+        <!-- <h1>hhh</h1>
+        <h1>uhdh</h1> -->
+    </div>
+        <p id="chal" class="nikal">hello i am paragraph</p>
+
+        <br>
+        <div id="n" class="h">
+           
+            <h2>hello </h2>
+            <span>hello i am span</span>
+        </div>
+        <script>
+            // let heading = document.getElementById("heading")
+            // let heading = document.getElementsByClassName("head")
+            // let heading = document.querySelector("h1")
+            // let heading = document.querySelectorAll("h1")
+            // console.log(heading)
+            let head = document.getElementById("heading")
+            head.style.color = "red";
+            head.innerText = "hello rhega jiiiii"
+
+
+            let h = document.getElementById("chal")
+            // let h = document.getElementsByClassName("nikal")
+            h.style.color = "blue";
+            h.innerText = "chal be";
+
+
+            let v = document.getElementById("n")
+            // let v = document.getElementsByClassName("h")
+            v.style.color = "blue";
+            v.innerText = "chal be";
+            
+            let div = document.getElementById("n")
+            div.innerHTML = "<h1>hhh</h1>"
+
+            // innerText space consider krleta hai 
+            // innerText display none waale ko nhi dikhaata
+            
+            // TextContent display none waale ko dikha deta hai and space consider nhi krta
+
+        </script>
+</body>
+</html>

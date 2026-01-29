@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #outer{
+            background-color: black;
+            width: 500px;
+            height: 500px;
+        }
+        #hey{
+            background-color: aqua;
+            width: 250px;
+            height: 250px;
+        }
+    </style>
+</head>
+<body>
+    <div id="outer">
+        
+        <div id="hey"><button>click</button></div>
+    </div>
+    <script>
+        let out=document.getElementById('outer')
+        let inn=document.getElementById('hey')
+        out.addEventListener('click',function(){
+            alert('outer div')
+        })
+        inn.addEventListener('click',function(event){
+            event.stopPropagation()
+            alert('inner div')
+        })
+        
+
+
+
+    </script>
+</body>
+</html>
